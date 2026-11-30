@@ -14,7 +14,7 @@
 | **Team** | 2 trainees working as a pair: one builds, the other reviews, then they swap |
 | **Data** | Sample data typed directly into the pages (names, courses, marks); buttons do not need to work yet |
 | **Result** | A live website on GitHub Pages, a GitHub repository with a README, and a 5-minute demo |
-| **Reference images** | A design canvas with a mockup of every page: [View Mockups](https://claude.ai/artifact/KNmDz3XnQiBeGGJL8cbU1e) |
+| **Reference images** | A design canvas with a mockup of every page |
 
 ### What You Will Practise
 
@@ -186,7 +186,7 @@ On paper, draw a box layout of each page using the mockups as reference. Mark wh
 
 ```html
 <main class="d-flex align-items-center justify-content-center min-vh-100 p-3">
-  <div class="card shadow-sm" style="width: 100%; max-width: 380px;">
+  <div class="card shadow-sm login-card">
     <div class="card-body p-4">
       <h1 class="h4 text-center mb-1">Student Portal</h1>
       <p class="text-center text-muted">Login to your account</p>
@@ -466,7 +466,7 @@ In `<main>`:
  
 <div class="card mb-4"><div class="card-body d-flex align-items-center gap-3 flex-wrap">
   <img src="assets/images/student.jpg" alt="Student photo"
-       class="rounded-circle" width="96" height="96" style="object-fit: cover;">
+       class="rounded-circle profile-photo">
   <div>
     <h2 class="h5 mb-1">Student Name</h2>
     <p class="text-muted mb-0">ID: STU-001 | name@example.com | Phone number</p>
@@ -563,8 +563,8 @@ Copy navbar and sidebar. In `<main>`:
     </div></div>
  
     <h2 class="h6">Campus location</h2>
-    <iframe src="PASTE-THE-EMBED-LINK-HERE" width="100%" height="250"
-            style="border: 0;" loading="lazy" title="Campus map"></iframe>
+    <iframe class="map-frame" src="PASTE-THE-EMBED-LINK-HERE"
+            loading="lazy" title="Campus map"></iframe>
   </div>
  
   <div class="col-lg-5">
@@ -890,5 +890,3 @@ Score each area from 1 (*Needs Work*) to 5 (*Excellent*):
 - [ ] **Printable Timetable:** Implement `@media print` styles for clean printing of the profile timetable
 - [ ] **FAQ / Help Page:** Create a contact page featuring an accordion for FAQs
 - [ ] **Footer:** Build a unified global footer with social links and contact info
-#   S t u d e n t - P o r t a l - M i n i - P r o j e c t  
- 
