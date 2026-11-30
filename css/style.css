@@ -1,0 +1,195 @@
+/* ==========================================================================
+   Student Portal - Beginner CSS
+   Clean, easy to understand styles:
+   - Spacing is defined here, not in HTML utility classes
+   - No inline styles
+   - No animations or transitions
+   ========================================================================== */
+
+/* 1. Brand Colors and Theme Variables */
+:root {
+  --brand: #2f5fd0;
+  --brand-dark: #244aa3;
+  --bg: #f4f6fb;
+  --ink: #1d2433;
+}
+
+/* 2. Global Reset and Base Styles */
+* { 
+  box-sizing: border-box; 
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: "Poppins", Arial, sans-serif;
+  margin: 0;
+}
+
+/* 3. Typography Spacing (Replaces mb-1, mb-2, mb-3, etc.) */
+h1, h2, h3, h4, h5, h6 {
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+p {
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+/* 4. Card Styling and Padding (Replaces mb-3, p-3, p-4) */
+.card {
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.card-body {
+  padding: 24px;
+}
+
+/* 5. Form Group Spacing (Replaces form mb-3) */
+.form-group {
+  margin-bottom: 16px;
+}
+
+/* 6. Brand Button and Background Helpers */
+.bg-brand { 
+  background-color: var(--brand) !important; 
+}
+
+.btn-brand {
+  background-color: var(--brand);
+  color: #ffffff;
+  border: none;
+  padding: 8px 16px;
+}
+
+.btn-brand:hover { 
+  background-color: var(--brand-dark); 
+  color: #ffffff; 
+}
+
+/* 7. Login and Register Layout (Replaces d-flex, min-vh-100, etc.) */
+.login-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 16px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 380px;
+}
+
+.register-card {
+  width: 100%;
+  max-width: 420px;
+}
+
+.auth-footer {
+  text-align: center;
+  margin-top: 16px;
+  margin-bottom: 0;
+}
+
+/* 8. Layout: Sidebar and Main Content Area */
+.sidebar {
+  background-color: #ffffff;
+  padding: 16px;
+  border-right: 1px solid #dee2e6;
+  min-height: 100vh;
+}
+
+.main-content {
+  padding: 24px;
+}
+
+.menu-toggle-wrapper {
+  padding: 16px 16px 0 16px;
+}
+
+/* 9. Dashboard Stats: CSS Grid Layout (Day 2) */
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.stat-card {
+  border: 0;
+  border-left: 4px solid var(--brand);
+  margin-bottom: 0;
+}
+
+/* 10. Course Cards: Flexbox (Day 2) */
+.filter-buttons {
+  margin-bottom: 24px;
+}
+
+.course-card .card-img-top {
+  height: 160px;
+  object-fit: cover;
+}
+
+.course-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 12px 16px;
+  border-top: 1px solid #f0f0f0;
+}
+
+/* 11. Profile Header and Photo (Day 2) */
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.profile-photo {
+  width: 96px;
+  height: 96px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+/* 12. Media and Map Frame (Day 3 & 4) */
+.video-wrapper {
+  margin-bottom: 20px;
+}
+
+.map-frame {
+  width: 100%;
+  height: 250px;
+  border: 0;
+}
+
+img, video, iframe {
+  max-width: 100%;
+}
+
+/* 13. Mobile Responsive Adjustments (Day 4) */
+@media (max-width: 767.98px) {
+  .sidebar {
+    min-height: auto;
+  }
+}
+
+@media (max-width: 576px) {
+  .display-6 { 
+    font-size: 1.8rem; 
+  }
+  .main-content { 
+    padding: 16px; 
+  }
+  .course-footer { 
+    flex-direction: column; 
+    gap: 8px; 
+    align-items: flex-start; 
+  }
+}
